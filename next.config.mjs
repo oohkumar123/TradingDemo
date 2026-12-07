@@ -1,1 +1,1 @@
-export default { output: 'export', trailingSlash: true, basePath: '/trading-demo' };
+export default { output: 'export', trailingSlash: true, basePath: '/TradingDemo' };
